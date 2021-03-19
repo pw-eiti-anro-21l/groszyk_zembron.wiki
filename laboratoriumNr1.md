@@ -1,6 +1,6 @@
 # Laboratorium 1 - dokumentacja
 
-## Opis plików źródłowych:
+## Opis plików źródłowych.
 
 ### * [my_node.py](https://github.com/pw-eiti-anro-21l/groszczyk_zembron/blob/main/my_package/my_package/my_node.py)
 `
@@ -13,7 +13,7 @@ Plik roslaunch uruchamiający węzeł turtlesim_node oraz my_node.
 
 
 ***
-## Instrukcja uruchomienia systemu opisanego w pliku roslaunch
+## Instrukcja uruchomienia systemu opisanego w pliku roslaunch.
 1. Po pobraniu paczki należy zbudować ją instrukcją: `colcon build --packages-select my_package`
 2. Zainstalować bibliotekę curtsies `pip3 install curtsies`
 3. W pliku roboczym użyć komendy: `. install/setup.bash`
@@ -26,7 +26,13 @@ Plik roslaunch uruchamiający węzeł turtlesim_node oraz my_node.
 Węzeł velocity_publisher publikuje wiadomości na temacie /turtle1/cmd_vel, który subskrybuje sim (turtlesim).
 ![schemat](https://github.com/pw-eiti-anro-21l/groszczyk_zembron/blob/main/pictures/Screenshot%20from%202021-03-19%2013-12-58.png)
 
+***
+## Zmiana klawiszy sterujących.
+
+Komenda zmieniająca domyślne klawisze sterujące: `ros2 param set /velocity_publisher <kierunek> <klawisz>`
 
 
 
 
+
+``
