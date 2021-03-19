@@ -1,1 +1,4 @@
-Welcome to the groszczyk_zembron wiki!
+# LABORATORIUM NUMER 1 - DOKUMENTACJA
+
+
+
