@@ -18,7 +18,15 @@ Plik roslaunch uruchamiający węzeł turtlesim_node oraz my_node.
 2. Zainstalować bibliotekę curtsies `pip3 install curtsies`
 3. W pliku roboczym użyć komendy: `. install/setup.bash`
 4. Wejść do pliku launch `cd ~/"plik_roboczy"/src/groszczyk_zembron/my_package/launch`
+
 5. Wywołać komendę: `ros2 launch turtle_launch.py`
 ***
 ##  Schemat i opis struktury systemu wraz z użytymi mechanizmami komunikacji.
+
+Węzeł velocity_publisher publikuje wiadomości na temacie /turtle1/cmd_vel, który subskrybuje sim (turtlesim).
+![schemat](https://github.com/pw-eiti-anro-21l/groszczyk_zembron/blob/main/pictures/Screenshot%20from%202021-03-19%2013-12-58.png)
+
+
+
+
 
