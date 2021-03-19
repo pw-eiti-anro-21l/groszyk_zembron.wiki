@@ -31,8 +31,4 @@ Węzeł velocity_publisher publikuje wiadomości na temacie /turtle1/cmd_vel, kt
 
 Komenda zmieniająca domyślne klawisze sterujące: `ros2 param set /velocity_publisher <kierunek> <klawisz>`
 
-
-
-
-
-``
+***
