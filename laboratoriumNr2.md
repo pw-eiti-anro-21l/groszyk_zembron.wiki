@@ -1,9 +1,9 @@
 # Laboratorium 2 - dokumentacja
-## Wizualizacja robota w programie RViz2
-![Robot](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-04-09%2017-49-37.png)
+/Screenshot%20from%202021-04-09%2017-49-37.png)
 ## Tablica DH 
 ![TablicaDH](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-04-09%2017-33-13.png)
-
+## Wizualizacja robota w programie RViz2
+![Robot](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures
 ## Opis plików źródłowych.
 ### Konwersja DH -> URDF
 * **[DHtransformToYaml.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad2/DHtransformToYaml.py)**
