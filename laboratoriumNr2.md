@@ -1,4 +1,6 @@
 # Laboratorium 1 - dokumentacja
+## Tablica DH 
+![TablicaDH](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-04-09%2017-33-13.png)
 
 ## Opis plików źródłowych.
 ### Konwersja DH -> URDF
