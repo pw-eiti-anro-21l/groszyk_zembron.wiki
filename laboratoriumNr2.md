@@ -15,4 +15,5 @@ Plik yaml zwracany przez DHtransformToYaml.py.
 ### URDF
 * **[robot1.urdf.xacro.xml](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad2/urdf/robot1.urdf.xacro.xml)**
 Zawiera opis robota z zablokowanymi stawami w formacie URDF. 
-* **[robot1_move.urdf.xacro.xml](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad2/urdf/robot1_move.urdf.xacro.xml)**
+* **[robot1_move.urdf.xacro.xml](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad2/urdf/robot1_move.urdf.xacro.xml)** Zawiera opis robota z ruchomymi stawami
+
