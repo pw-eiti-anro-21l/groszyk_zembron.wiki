@@ -49,7 +49,7 @@ Oraz w osobnym oknie (z dołączonymi plikami źródłowymi):
 
 Położenie członów dostosowujemy za pomocą suwaków znajdujących się w oknie "Joint State Publisher".
 
-##Testy
+## Testy
 Aby przetestować działanie układu włączyliśmy nasłuchiwanie parametrów "joint_states" oraz "tf" ('ros2 topic echo joint_states' oraz 'ros2 topic echo tf').Załączone zrzuty ekranu prezentują wartości tych parametrów przed i po zmianie położenia poszczególnych członów robota. Ich zmiana świadczy o poprawnym działaniu.
 
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-04-11%2015-10-51.png)
