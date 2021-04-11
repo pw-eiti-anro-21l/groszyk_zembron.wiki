@@ -17,4 +17,9 @@ Plik yaml zwracany przez DHtransformToYaml.py.
 Zawiera opis robota z zablokowanymi stawami w formacie URDF. 
 * **[robot1_move.urdf.xacro.xml](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad2/urdf/robot1_move.urdf.xacro.xml)** Zawiera opis robota z ruchomymi stawami
 ## Schemat struktury systemu 
+### Stawy zablokowane
+ ![schemat stawy ruchome](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-04-11%2014-18-13.png)
+Węzeł robot state publisher publikuje na temacie tf informację położeniu i orientacji poszczególnych elementów robota.Temat /robot_description pośredniczy w nawiązaniu połączenia z wizualizatorem co umożliwia obserwowanie struktury manipulatora oraz ułożenie układów współrzędnych związanych z jego stawami (tf).
+### Stawy ruchome 
 ![schemat stawy ruchome](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-04-11%2014-01-23.png)
+ dwa pliki launch. Pierwszy uruchamia RViz2 oraz węzeł robot_state_publisher, a drugi - węzeł joint_state_publisher_gui. Joint_state_publisher_gui generuje wartości złączowe (u nas kąty obrotu) i publikuje je na temacie /joint_states. .
