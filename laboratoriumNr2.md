@@ -32,3 +32,20 @@ Pierwszy z plików launch uruchamia RViz2 oraz węzeł robot_state_publisher, a 
 > `sudo apt install ros-foxy-joint-state-publisher-gui`
 
 > `pip3 install mathutils`
+
+* Następnie należy zbudować pakiet w przestrzeni roboczej:
+> `colcon build`
+* Otwieramy kolejne okno terminala i dołączamy pliki źródłowe:
+> `source install/setup.bash`
+* Jeśli chcemy uruchomić robota z zablokowanymi stawami:
+> `ros2 launch zad2 demo1.launch.py`
+* Natomiast robota z ruchomymi stawami uruchamiamy komendami:
+
+> `ros2 launch zad2 demo21.launch.py`
+
+Oraz w osobnym oknie(z dołączonymi plikami źródłowymi):
+
+> `ros2 launch zad2 demo2.launch.py`
+
+
+
