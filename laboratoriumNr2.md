@@ -22,4 +22,10 @@ Zawiera opis robota z zablokowanymi stawami w formacie URDF.
 Węzeł robot state publisher publikuje na temacie tf informację położeniu i orientacji poszczególnych elementów robota.Temat /robot_description pośredniczy w nawiązaniu połączenia z wizualizatorem co umożliwia obserwowanie struktury manipulatora oraz ułożenie układów współrzędnych związanych z jego stawami (tf).
 ### Stawy ruchome 
 ![schemat stawy ruchome](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-04-11%2014-01-23.png)
-Pierwszy z plików launch uruchamia RViz2 oraz węzeł robot_state_publisher, a drugi - węzeł joint_state_publisher_gui. Joint_state_publisher_gui generuje wartości złączowe (u nas kąty obrotu) i publikuje je na temacie /joint_states. .
+Pierwszy z plików launch uruchamia RViz2 oraz węzeł robot_state_publisher, a drugi - węzeł joint_state_publisher_gui. Joint_state_publisher_gui generuje wartości złączowe (u nas kąty obrotu) i publikuje je na temacie /joint_states.
+## Uruchomienie 
+* Przed uruchomieniem należy zainstalować niezbędne pakiety:
+> `sudo apt install ros-foxy-xacro`
+> `sudo apt install ros-foxy-joint-state-publisher`
+> `sudo apt install ros-foxy-joint-state-publisher-gui`
+> `pip3 install mathutils`
