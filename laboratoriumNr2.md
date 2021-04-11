@@ -47,5 +47,5 @@ Oraz w osobnym oknie(z dołączonymi plikami źródłowymi):
 
 > `ros2 launch zad2 demo2.launch.py`
 
-
+Położenie członów dostosowujemy za pomocą suwaków znajdujących się w oknie "Joint State Publisher".
 
