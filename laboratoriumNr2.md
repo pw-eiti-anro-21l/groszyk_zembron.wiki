@@ -26,6 +26,9 @@ Pierwszy z plików launch uruchamia RViz2 oraz węzeł robot_state_publisher, a 
 ## Uruchomienie 
 * Przed uruchomieniem należy zainstalować niezbędne pakiety:
 > `sudo apt install ros-foxy-xacro`
+
 > `sudo apt install ros-foxy-joint-state-publisher`
+
 > `sudo apt install ros-foxy-joint-state-publisher-gui`
+
 > `pip3 install mathutils`
