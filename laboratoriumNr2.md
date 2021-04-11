@@ -3,7 +3,7 @@
 ## Tablica DH 
 ![TablicaDH](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-04-09%2017-33-13.png)
 ## Wizualizacja robota w programie RViz2
-![Robot](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-04-09%2017-49-37.png)
+![Robot](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-04-11%2013-52-39.png)
 ## Opis plików źródłowych.
 ### Konwersja DH -> URDF
 * **[DHtransformToYaml.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad2/DHtransformToYaml.py)**
