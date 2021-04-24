@@ -29,9 +29,9 @@ Dla węzła kdl:
 Dla no_dkl:
 > `ros2 run zad2 no_kdl`
 
-##Testy
+## Testy
 Działanie stworzonych węzłów sprawdziliśmy za pomocą biblioteki RqtPlot, badając pozycję pozycję oraz orientację końcówki podczas zmiany jej położenia:
-![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/ScreenRvizLab3.png)
+
 ![orientacja](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/RqtPlotOrientationLab3.png)
 ![pozycja](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/RqtPlotPositionLab3.png)
 
