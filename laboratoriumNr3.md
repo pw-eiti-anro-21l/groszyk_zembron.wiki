@@ -1,9 +1,9 @@
-#Laboratorium 3 - dokumnetacja
+# Laboratorium 3 - dokumnetacja
 
-##Opis plików źródłowych:
-###nokdl_dkin.py
+## Opis plików źródłowych:
+### nokdl_dkin.py
 > Węzeł wyznaczający pozycję końcówki(narzędzia) na podstawie zadania kinematyki prostej (operacje na macierzach przekształcenia jednorodnego)
-###kdl_dkin.py
+### kdl_dkin.py
 > Węzeł wyliczający pozycję narzędzia za pomocą biblioteki PyKDL, poprzez stworzenie obiektu klasy "Chain". Program wylicza położenie za pomocą rekursywnego solvera kinematyki prostej.
 
 ***
