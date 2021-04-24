@@ -24,13 +24,15 @@ Wszystkie trzy położenia końcówek: generowana przez TF oraz pochodzące z w�
 * Uruchamiamy również dwa węzły no_kdl oraz kdl:
 > `ros2 launch zad2 demo31.launch.py`
 * Ewentualnie możliwe jest uruchomienie poszczególnych wezłów za pomocą komend:
+
 Dla węzła kdl:
 > `ros2 run zad2 kdl`
+
 Dla no_dkl:
 > `ros2 run zad2 no_kdl`
 
 ## Testy
-Działanie stworzonych węzłów sprawdziliśmy za pomocą biblioteki RqtPlot, badając pozycję pozycję oraz orientację końcówki podczas zmiany jej położenia:
+Działanie stworzonych węzłów sprawdziliśmy za pomocą biblioteki RqtPlot, badając pozycję oraz orientację końcówki podczas zmiany jej położenia:
 
 ![orientacja](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/RqtPlotOrientationLab3.png)
 ![pozycja](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/RqtPlotPositionLab3.png)
