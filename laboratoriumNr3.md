@@ -26,8 +26,15 @@ Wszystkie trzy położenia końcówek: generowana przez TF oraz pochodzące z w�
 * Ewentualnie możliwe jest uruchomienie poszczególnych wezłów za pomocą komend:
 Dla węzła kdl:
 > `ros2 run zad2 kdl`
-
 Dla no_dkl:
 > `ros2 run zad2 no_kdl`
+
+##Testy
+Działanie stworzonych węzłów sprawdziliśmy za pomocą biblioteki RqtPlot, badając pozycję pozycję oraz orientację końcówki podczas zmiany jej położenia:
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/ScreenRvizLab3.png)
+![orientacja](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/RqtPlotOrientationLab3.png)
+![pozycja](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/RqtPlotPositionLab3.png)
+
+Oba węzły publikują dokładnie w tym samym czasie takie same informacje - z tego powodu przebiegi danych parametrów pokrywają się - wyliczane pozycje przez oba węzły pokrywają się.
 
 
