@@ -10,3 +10,7 @@
 Oba węzły otrzymują informację o zadanej pozycji stawów poprzez subskrybcję tematu joint_states. Następnie po dokonaniu obliczeń publikują wyniki kolejno na tematach: "pose_stamped_nonkdl" - no_kdl oraz "pose_stamped_kdl" - kdl. 
 ## Schemat struktury 
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/SchematRqtLab3.png)
+## Symulacja w Rviz2
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/ScreenRvizLab3.png)
+Wszystkie trzy położenia końcówek: generowana przez TF oraz pochodzące z węzłów kdl i no_kdl mają taką samą pozycję. Długości oraz grubości osi zostały zmienione tak, aby można je było rozróżnić.
+## Uruchomienie
