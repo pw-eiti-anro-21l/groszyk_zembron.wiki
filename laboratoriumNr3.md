@@ -24,6 +24,7 @@ Wszystkie trzy położenia końcówek: generowana przez TF oraz pochodzące z w�
 * Uruchamiamy również dwa węzły no_kdl oraz kdl:
 > `ros2 launch zad2 demo31.launch.py`
 * Ewentualnie możliwe jest uruchomienie poszczególnych wezłów za pomocą komend:
+_! jeśli w rvizie nie pokazują się osie związane z dodatkowymi węzłami należy w lewym dolnym rogu ekranu nacisnąć przycisk 'add', następnie w oknie którym się pojawi dodać węzły /pose_stamped_kdl oraz /pose_stamped_nonkdl _
 
 Dla węzła kdl:
 > `ros2 run zad2 kdl`
