@@ -30,7 +30,7 @@ Dla węzła kdl:
 Dla no_dkl:
 > `ros2 run zad2 no_kdl`
 
-_ ! jeśli w rvizie nie pokazują się osie związane z dodatkowymi węzłami należy w lewym dolnym rogu ekranu nacisnąć 'add', następnie w oknie którym się pojawi dodać węzły (w zakładce 'by topic') /pose_stamped_kdl oraz /pose_stamped_nonkdl _
+_  ! jeśli w rvizie nie pokazują się osie związane z dodatkowymi węzłami należy w lewym dolnym rogu ekranu nacisnąć 'add', następnie w oknie którym się pojawi dodać węzły (w zakładce 'by topic') /pose_stamped_kdl oraz /pose_stamped_nonkdl  _
 
 ## Testy
 Działanie stworzonych węzłów sprawdziliśmy za pomocą biblioteki RqtPlot, badając pozycję oraz orientację końcówki podczas zmiany jej położenia:
