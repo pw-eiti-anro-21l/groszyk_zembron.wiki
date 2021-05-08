@@ -19,5 +19,6 @@
 > `pip3 install transforms3d`
 
 
-#uruchomienie węzłą joint
+# uruchomienie węzłą joint
+# uruchomienie węzłą oint
 
