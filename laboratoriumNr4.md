@@ -6,13 +6,16 @@
 Plik zawiera węzeł jint klienta serwisu interpolującego. Podczas wywołania w konsoli przyjmuje parametry zadanego położenia w trzech stawach, czas w jakim wykona się interpolacja oraz metoda interpolacji. Węzeł obsługuję niepoprawne działania użytkownika takie jak: podanie nieprawidłowych wartości, podanie ujemnego lub zerowego czasu. Węzeł informuje nas także o poprawnym zakończeniu interpolacji.
 
 #### * [jint_srv.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/jint_srv.py)
-Plik zawiera serwis interpolujący. Do wyboru są dwie metody interpolacji: podstawowa- liniowa oraz rozszerzona- wielomianowa 3 stopnia. Okres próbkowania kolejnych położeń stawów wynosi 0.1 sekundy.
+Plik zawiera serwis interpolujący. Do wyboru są dwie metody interpolacji: podstawowa- liniowa ('lin') oraz rozszerzona- wielomianowa 3 stopnia ('pol'). Okres próbkowania kolejnych położeń stawów wynosi 0.1 sekundy.
 
 
 ### Interpolacja pozycji pewnego układu w przestrzeni operacyjnej (Kartezjańskiej): 
 #### * [oint_client.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/oint_client.py)
-#### * [oint_srv.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/oint_srv.py)
+Plik zawiera węzeł jint klienta serwisu interpolującego. Podczas wywołania w konsoli przyjmuje parametry położenia w układzie Kartezjańskim ,parametry orientacji, czas wykonania interpolacji oraz metodę interpolacji. Węzeł obsługuję niepoprawne działania użytkownika takie jak: podanie nieprawidłowych wartości, podanie ujemnego lub zerowego czasu. Węzeł informuje nas także o poprawnym zakończeniu interpolacji.
+ 
 
+#### * [oint_srv.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/oint_srv.py)
+Plik zawiera serwis interpolujący. Do wyboru są cztery metody interpolacji: wersja postawowa- liniowa ('lin') oraz - wielomianowa 3 stopnia ('pol'), wersja rozszerzona- liniowa ('lin_extended') oraz wielomianowa 3 stopnia ('pol_extended'). Interpolacja rozszerzona dodatkowo interpoluje orientacje. Okres próbkowania kolejnych położeń stawów wynosi 0.1 sekundy.
 
 ## Uruchomienie:
 * Po pobraniu pakietu z GitHuba należy zbudować pakiet w przestrzeni roboczej:
