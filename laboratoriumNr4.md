@@ -24,8 +24,12 @@ Plik zawiera serwis interpolujący. Do wyboru są cztery metody interpolacji: we
 > `source install/setup.bash`
 * Należy pobrać dodatkowy pakiet komendą:
 > `pip3 install transforms3d`
+### Interpolacja trajektorii w przestrzeni konfiguracyjnej :
+
+### Interpolacja pozycji pewnego układu w przestrzeni operacyjnej (Kartezjańskiej):
 
 
-### uruchomienie węzłą jint
-### uruchomienie węzłą oint
+## Struktura systemu:
+
+## Testy:
 
