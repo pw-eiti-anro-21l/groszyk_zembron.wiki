@@ -1,13 +1,17 @@
 # Laboratorium 4- dokumentacja
 
 ## Opis plików źródłowych:
-### * [jint_client.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/jint_client.py)
+### Interpolacja trajektorii w przestrzeni konfiguracyjnej :
+#### * [jint_client.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/jint_client.py)
+Plik zawiera węzeł jint klienta serwisu interpolującego. Podczas wywołania w konsoli przyjmuje parametry zadanego położenia w trzech stawach, czas w jakim wykona się interpolacja oraz metoda interpolacji. Węzeł obsługuję niepoprawne działania użytkownika takie jak: podanie nieprawidłowych wartości, podanie ujemnego lub zerowego czasu. Węzeł informuje nas także o poprawnym zakończeniu interpolacji.
+
+#### * [jint_srv.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/jint_srv.py)
+Plik zawiera serwis interpolujący. Do wyboru są dwie metody interpolacji: podstawowa- liniowa oraz rozszerzona- wielomianowa 3 stopnia. Okres próbkowania kolejnych położeń stawów wynosi 0.1 sekundy.
 
 
-### * [jint_srv.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/jint_srv.py)
-
-### * [oint_client.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/oint_client.py)
-### * [oint_srv.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/oint_srv.py)
+### Interpolacja pozycji pewnego układu w przestrzeni operacyjnej (Kartezjańskiej): 
+#### * [oint_client.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/oint_client.py)
+#### * [oint_srv.py](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/zad4/zad4/oint_srv.py)
 
 
 ## Uruchomienie:
