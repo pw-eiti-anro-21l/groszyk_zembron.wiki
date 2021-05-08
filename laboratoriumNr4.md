@@ -25,6 +25,13 @@ Plik zawiera serwis interpolujący. Do wyboru są cztery metody interpolacji: we
 * Należy pobrać dodatkowy pakiet komendą:
 > `pip3 install transforms3d`
 ### Interpolacja trajektorii w przestrzeni konfiguracyjnej :
+1. Uruchomienie serwisu:
+> `ros2 run zad4 interpolation_srv`
+2. Uruchomienie skonfigurowanego Rviz2:
+> `ros2 launch zad4 demo4.launch.py`
+3. Uruchomienie klienta serwisu:
+> `ros2 run zad4 interpolation_client 1 0 0 lin`
+Według schematu > `ros2 run zad4 interpolation_client joint_position1 joint_position2 joint_position2 metoda`
 
 ### Interpolacja pozycji pewnego układu w przestrzeni operacyjnej (Kartezjańskiej):
 
