@@ -46,5 +46,13 @@ Plik zawiera serwis interpolujący. Do wyboru są cztery metody interpolacji: we
 ### Interpolacja trajektorii w przestrzeni konfiguracyjnej :
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/struktura_systemu_interpolacja_jint.png)
 
+### Interpolacja pozycji pewnego układu w przestrzeni operacyjnej (Kartezjańskiej):
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/struktura_oint.png)
+
 ## Testy:
+### Interpolacja trajektorii w przestrzeni konfiguracyjnej :
+####Interpolacja liniowa
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/interpolacja_liniowa_przebieg.png)
+####Interpolacja wielomianowa
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/interpolacja_wielomianowa_przebieg.png)
 
