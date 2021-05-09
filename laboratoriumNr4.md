@@ -51,8 +51,8 @@ Plik zawiera serwis interpolujący. Do wyboru są cztery metody interpolacji: we
 
 ## Testy:
 ### Interpolacja trajektorii w przestrzeni konfiguracyjnej :
-####Interpolacja liniowa
+#### Interpolacja liniowa
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/interpolacja_liniowa_przebieg.png)
-####Interpolacja wielomianowa
+#### Interpolacja wielomianowa
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/interpolacja_wielomianowa_przebieg.png)
 
