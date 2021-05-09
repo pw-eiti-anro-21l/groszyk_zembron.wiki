@@ -38,11 +38,13 @@ Plik zawiera serwis interpolujący. Do wyboru są cztery metody interpolacji: we
 > `ros2 run zad4 oint_interpolation_srv`
 2. Uruchomienie skonfigurowanego Rviz2:
 > `ros2 launch zad4 demo41.launch.py`
-3. Uruchomienie klienta serwisu:
+3. Uruchomienie klienta serwisu(przykład):
 > `ros2 run zad4 oint_interpolation_client 1 0 0 1.57 0 0 3 pol_extended`
-* Schemat `ros2 run zad4 oint_interpolation_client x y z roll pitch yaw czas metoda`
+* Schemat `ros2 run zad4 oint_interpolation_client x y z roll pitch yaw czas metoda(lin/lin_extended/pol/pol_extended)`
 
 ## Struktura systemu:
+### Interpolacja trajektorii w przestrzeni konfiguracyjnej :
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/struktura_systemu_interpolacja_jint.png)
 
 ## Testy:
 
