@@ -61,7 +61,10 @@ Plik zawiera serwis interpolujący. Do wyboru są cztery metody interpolacji: we
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/pozycja_lin_oint.png)
 #### Interpolacja liniowa - orientacja - wersja rozszerzona
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/oint_lin_extended_kwaternion.png)
+
+Uwaga: interpolowane są kąty roll, pitch, yaw a nie kwaternion.
 #### Interpolacja wielomianowa - położenie
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/oint_pozycja_pol.png)
 #### Interpolacja wielomianowa - orientacja - wersja rozszerzona
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/oint_pol_extended_kwaterion.png)
+Uwaga: interpolowane są kąty roll, pitch, yaw a nie kwaternion.
