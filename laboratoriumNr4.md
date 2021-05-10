@@ -51,8 +51,17 @@ Plik zawiera serwis interpolujący. Do wyboru są cztery metody interpolacji: we
 
 ## Testy:
 ### Interpolacja trajektorii w przestrzeni konfiguracyjnej :
-#### Interpolacja liniowa
+#### Interpolacja liniowa 
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/interpolacja_liniowa_przebieg.png)
 #### Interpolacja wielomianowa
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/interpolacja_wielomianowa_przebieg.png)
 
+### Interpolacja pozycji pewnego układu w przestrzeni operacyjnej (Kartezjańskiej):
+#### Interpolacja liniowa - położenie
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/pozycja_lin_oint.png)
+#### Interpolacja liniowa - kąt - wersja rozszerzona
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/oint_lin_extended_kwaternion.png)
+#### Interpolacja wielomianowa - położenie
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/oint_pozycja_pol.png)
+#### Interpolacja wielomianowa - kąt - wersja rozszerzona
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/oint_pol_extended_kwaterion.png)
