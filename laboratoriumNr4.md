@@ -29,9 +29,9 @@ Plik zawiera serwis interpolujący. Do wyboru są cztery metody interpolacji: we
 > `ros2 run zad4 interpolation_srv`
 2. Uruchomienie skonfigurowanego Rviz2:
 > `ros2 launch zad4 demo4.launch.py`
-3. Uruchomienie klienta serwisu:
+3. Uruchomienie klienta serwisu(przykład):
 > `ros2 run zad4 interpolation_client 1 0 0 3 lin`
-* Schemat `ros2 run zad4 interpolation_client joint_position1 joint_position2 joint_position3 czas metoda`
+* Schemat `ros2 run zad4 interpolation_client joint_position1 joint_position2 joint_position3 czas metoda(lin/pol)`
 
 ### Interpolacja pozycji pewnego układu w przestrzeni operacyjnej (Kartezjańskiej):
 1. Uruchomienie serwisu:
