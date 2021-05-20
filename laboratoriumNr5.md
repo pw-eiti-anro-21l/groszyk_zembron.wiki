@@ -17,7 +17,9 @@ W ramach laboratorium dodano plik ikin.py odpowiadający za wyliczanie odwortnej
 ## Instrukcja uruchomienia 
 Przed uruchomieniem należy zainstalować niezbędne biblioteki:
 > `pip3 install scipy`
+
 > `pip3 install numpy`
+
 > `pip3 install simpy`
 * Po pobraniu pakietu z GitHuba należy zbudować pakiet w przestrzeni roboczej:
 > `colcon build`
