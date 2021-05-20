@@ -15,9 +15,23 @@ W ramach laboratorium dodano plik ikin.py odpowiadający za wyliczanie odwortnej
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/struktura_zad5.png)
 
 ## Instrukcja uruchomienia 
+* Po pobraniu pakietu z GitHuba należy zbudować pakiet w przestrzeni roboczej:
+> `colcon build`
+* Uwaga w każdym nowym oknie należy dołączyć niezbędne pliki źródłowe komendą:
+> `source install/setup.bash`
+* Następnie w nowym oknie terminala uruchamiamy Rviza2  za pomocą komendy:
+> `ros2 launch zad5 demo5.launch.py`
+* Uruchamiamy również dwa service ikin oraz oint_srv:
+> `ros2 launch zad5 demo51.launch.py`
+* W tym momencie można już zarządać aby robot zatoczył końcówką porządany kształt (elipsy/prostokąta). Przykładowe wywołanie:
+> `ros2 run zad5 oint_interpolation_client 1 1 1 2 2 5 rectangle`
+
+Ogólny schemat to: ros2 run zad5 oint_interpolation_client [pozycja początkowa x y z] [ dłuogśic boków prostokąta a b / długości półosi wielkiej/ małej a/b] [czas w sekundach] [rodzaj kształtu prostokąt/elipsa]
 
 
 ## Symulacja w Rviz2 oraz testy
+
+Działanie układu potwierdza smuga pozostawiana przez końcówkę robota układająca się w porządany kształt.
 
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/elipsa_zad5.png)
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/prostokat_zad5.png)
