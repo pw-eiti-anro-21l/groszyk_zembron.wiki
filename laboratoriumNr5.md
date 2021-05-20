@@ -1,3 +1,4 @@
+# Laboratorium 5- dokumentacja
 ## Opis plików źródłowych:
 W ramach laboratorium dodano plik ikin.py odpowiadający za wyliczanie odwortnej kinematyki względem położenia końcówki. Zmodwyfikowano również pliki oint_client.py oraz oint_srv.py aby możliwy był cykliczny ruch końcówki zataczającej kształt elipsy lub prostokąta. Dodano również obsługę punktów zadanych które nie mogą zostać osiągnięte - znajdujących się poza sferą do której może dotrzeć manipulator. W takim wypadku w terminalu pojawia się stosowny komunikat oraz zatrzymywany jest ruch robota.
 ## Schemat struktury 
