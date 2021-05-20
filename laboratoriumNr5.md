@@ -17,5 +17,4 @@ W ramach laboratorium dodano plik ikin.py odpowiadający za wyliczanie odwortnej
 ## Symulacja w Rviz2
 
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/elipsa_zad5.png)
-https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/prostokat_zad5.png
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/prostokat_zad5.png)
