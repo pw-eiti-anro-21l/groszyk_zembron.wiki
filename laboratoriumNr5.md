@@ -10,7 +10,6 @@ Przed uruchomieniem należy zainstalować niezbędne biblioteki:
 
 > `pip3 install numpy`
 
-> `pip3 install simpy`
 * Po pobraniu pakietu z GitHuba należy zbudować pakiet w przestrzeni roboczej:
 > `colcon build`
 * Uwaga w każdym nowym oknie należy dołączyć niezbędne pliki źródłowe komendą:
