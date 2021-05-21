@@ -12,7 +12,7 @@ Przed uruchomieniem należy zainstalować niezbędne biblioteki:
 
 * Po pobraniu pakietu z GitHuba należy zbudować pakiet w przestrzeni roboczej:
 > `colcon build`
-* Uwaga w każdym nowym oknie należy dołączyć niezbędne pliki źródłowe komendą:
+* Uwaga! w każdym nowym oknie należy dołączyć niezbędne pliki źródłowe komendą:
 > `source install/setup.bash`
 * Następnie w nowym oknie terminala uruchamiamy Rviza2  za pomocą komendy:
 > `ros2 launch zad5 demo5.launch.py`
