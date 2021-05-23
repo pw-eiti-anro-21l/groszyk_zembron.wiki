@@ -4,6 +4,9 @@ W ramach laboratorium dodano plik ikin.py odpowiadający za wyliczanie odwortnej
 ## Schemat struktury 
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/struktura_zad5.png)
 
+Węzeł ikin pobiera z tematu /oint_interpolate położenie współrzędne interpolowanej osi a następnie rozwiązuje zadanie odwrotnej kinematyki i wysyła wynikowe położenie stawów na temat /joint_interpolate
+
+
 ## Instrukcja uruchomienia 
 Przed uruchomieniem należy zainstalować niezbędne biblioteki:
 > `pip3 install scipy`
