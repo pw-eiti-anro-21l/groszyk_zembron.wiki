@@ -30,3 +30,7 @@ Działanie układu potwierdza smuga pozostawiana przez końcówkę robota układ
 
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/elipsa_zad5.png)
 ![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/prostokat_zad5.png)
+Wykres położenia związanego z końcówką robota
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/Screenshot%20from%202021-05-23%2019-56-35.png)
+Wykres położenia interopolowanej osi
+![pierwsze](https://github.com/pw-eiti-anro-21l/groszyk_zembron/blob/main/pictures/oint_polozenie.png)
